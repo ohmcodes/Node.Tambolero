@@ -1,0 +1,7 @@
+{
+  "appId": "com.ohmcodes.tambolero",
+  "appName": "Tambolero",
+  "webDir": "dist/app",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false }
+}

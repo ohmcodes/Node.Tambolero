@@ -1,0 +1,4 @@
+{
+  "note": "Optional GM drum-kit SoundFont banks for npm run soundfonts. Each bank: {id, name, kind, program (GM drum kit number, 0 = standard), url, archive?, big?, sha256?, license, attribution, source}. Only freely licensed banks. Empty = built-in synthesized drum kit only.",
+  "banks": []
+}
