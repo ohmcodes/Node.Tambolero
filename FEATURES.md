@@ -8,7 +8,7 @@
 - Limbs: play hands + feet, hands only or feet only; the rest sounds as backing
 - Kit sizes 5 / 7 / 9 pads (or auto), pad labels (letters / names / PC keys / off), R / L sticking display
 - Acoustic drum voices synthesized in the browser (Rock / Jazz / Studio kits); GM drum SoundFont engine and your own .sf2
-- Library: about 60 original CC0 sheets (beats, fills, rudiments, foot exercises) with search, style / level / limbs filters, ratings and local progress
+- Library: 66 original CC0 sheets (beats, fills, rudiments, foot exercises) with search, style / level / limbs filters, ratings and local progress
 - Pattern-grid editor (#/edit): rows = pads, columns = steps; fork any sheet; print / PDF drum staff; save on device; import / export JSON
 - Compose studio (#/compose): multi-track, record from the mic or PC keys with count-in, export MP3 / WAV / MIDI, "Make lesson"
 - Import: drum MIDI, MusicXML (.mxl too), audio and video transcription (beta), sheet PDF / photo through optional server OMR

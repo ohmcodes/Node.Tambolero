@@ -9,7 +9,7 @@ Interactive drum learning app for the traditional acoustic kit: hits fall onto d
 See [FEATURES.md](FEATURES.md). Highlights: falling hits, wait / play-along / listen / loop / metronome, timing-only mic judging (Perfect / Good / Bad / Missed), 5 / 7 / 9 pad kits, R / L sticking, pattern-grid editor with print / PDF, composer with MP3 / WAV / MIDI export, drum MIDI / MusicXML / audio import, community sheets, game and leaderboards, PWA.
 
 ## Library
-About 60 original CC0 sheets: beats (rock, pop, funk, blues, reggae, metal, hip-hop, jazz, latin, kids), fills, the standard rudiments and foot exercises, from beginner to advanced. Every sheet carries a `license` and a `source`.
+66 original CC0 sheets: beats (rock, pop, funk, blues, reggae, metal, hip-hop, jazz, latin, kids), fills, the standard rudiments and foot exercises, from beginner to advanced. Every sheet carries a `license` and a `source`.
 
 ## Quick start
 ```
